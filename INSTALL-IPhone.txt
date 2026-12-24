@@ -1,0 +1,20 @@
+USAHAKALKU — PANDUAN PASANG DI IPHONE
+
+1. Isi folder public perlu diunggah ke layanan static hosting yang menyediakan HTTPS.
+2. Buka URL HTTPS tersebut lewat Safari pada iPhone.
+3. Tunggu halaman selesai dimuat dengan internet aktif.
+4. Tekan Bagikan (kotak dengan panah ke atas).
+5. Pilih Tambahkan ke Layar Utama / Add to Home Screen.
+6. Tekan Tambah, lalu jalankan dari ikon UsahaKalku.
+
+PENGGUNAAN
+- Setelah kunjungan awal dan cache PWA terbentuk, aplikasi dapat dibuka offline.
+- Bahan, menu, resep, bundling, dan pengaturan tersimpan lokal di iPhone.
+- Tidak perlu backend, login, atau koneksi internet untuk kalkulasi harian.
+
+PENTING
+- Data lokal tidak otomatis tersinkronisasi ke perangkat lain.
+- Buka Pengaturan > Cadangkan & pulihkan data > Unduh cadangan JSON secara berkala.
+- Jangan hapus data situs di Safari atau hapus web app sebelum membuat cadangan.
+
+PENTING: Unggah seluruh isi folder proyek ke folder /arel/ di repository GitHub Pages (bukan ke root domain). Versi ini sudah memakai path relatif agar CSS, JavaScript, ikon, manifest, dan service worker terbaca pada URL /arel/. Setelah deploy, lakukan refresh halaman Safari. Jika pernah membuka versi lama, tutup tab lama lalu buka kembali URL.
